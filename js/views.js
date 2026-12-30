@@ -186,7 +186,8 @@ export function catalogueView() {
     <header class="hero">
       <p class="eyebrow">Guide de visionnage MCU</p>
       <h1>Fil Rouge</h1>
-      <p class="hero-sub"><b>${seen}</b> vus sur ${total}</p>
+      <div class="hero-row"><p class="hero-sub"><b>${seen}</b> vus sur ${total}</p>
+        <button class="btn tonal ripple" data-act="share">${icon('share')}Partager</button></div>
       ${wavy(total ? seen / total : 0, 'Progression totale')}
     </header>
     <div class="searchbar">${icon('search')}<input type="search" id="q" placeholder="Rechercher un titre" value="${search.q}" autocomplete="off" enterkeyhint="search" aria-label="Rechercher un titre"></div>

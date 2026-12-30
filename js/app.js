@@ -52,6 +52,10 @@ function settingsView() {
       </div>
     </section>
     <section class="panel"><h2>Installation</h2>${installBlock()}</section>
+    <section class="panel"><h2>Partager</h2>
+      <p class="muted">Envoie le lien, avec la marche à suivre pour installer l’application.</p>
+      <button class="btn filled big ripple" data-act="share">${icon('share')}Envoyer le lien</button>
+    </section>
     <section class="panel"><h2>Mises à jour</h2>
       <p class="muted">Version ${VERSION.startsWith('__') ? 'de développement' : VERSION}. L’application et la liste se mettent à jour toutes seules.</p>
       <button class="btn tonal ripple" data-act="update">${icon('refresh')}Rechercher maintenant</button>
@@ -150,6 +154,27 @@ function renderChrome(r) {
   if (!showFab) fabHost.classList.remove('open');
 }
 
+/* ---------- Partage ---------- */
+const INVITE = 'Fil Rouge : quoi voir dans le MCU, intrigue par intrigue.\nPour l’installer : sur iPhone, ouvre le lien dans Safari puis Partager → « Sur l’écran d’accueil » ; sur Android, ouvre-le dans Chrome puis menu ⋮ → « Installer l’application ».';
+
+async function shareApp() {
+  const url = new URL('./', location.href).href;
+  if (navigator.share) {
+    try {
+      await navigator.share({ title: 'Fil Rouge', text: INVITE, url });
+      return;
+    } catch (error) {
+      if (error.name === 'AbortError') return; // menu refermé par l'utilisateur
+    }
+  }
+  try {
+    await navigator.clipboard.writeText(`${INVITE}\n${url}`);
+    snackbar('Lien copié : collez-le dans un message.');
+  } catch {
+    snackbar('Adresse à envoyer : ' + url, { duration: 10000 });
+  }
+}
+
 /* ---------- Actions ---------- */
 function setFab(open) {
   fabHost.classList.toggle('open', open);
@@ -214,6 +239,7 @@ const actions = {
     );
   },
   install: () => pwa.promptInstall(),
+  share: shareApp,
   update: async () => {
     try {
       const [app, list] = await Promise.all([pwa.checkForUpdate(), store.refresh()]);

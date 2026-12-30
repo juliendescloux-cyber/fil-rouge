@@ -7,6 +7,10 @@ PWA sans dépendance : films et séries classés par saga et phase, importance o
 - **Pixel / Android (Chrome)** : ouvrir le lien, puis Réglages → « Installer l'application ».
 - **iPhone (Safari)** : ouvrir le lien, puis Partager → « Sur l'écran d'accueil ».
 
+## Envoyer le lien
+
+Bouton **Partager** en haut du catalogue, ou Réglages → « Envoyer le lien ». Le message joint les étapes d'installation.
+
 ## Modifier la liste (auteur)
 
 1. Créer un jeton GitHub : *Settings → Developer settings → Fine-grained tokens*, limité à ce seul dépôt, avec **Contents : Read and write**.
