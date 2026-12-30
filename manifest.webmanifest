@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "Fil Rouge — Guide MCU",
+  "short_name": "Fil Rouge",
+  "description": "Films et séries du MCU : quoi voir, et pour quelle intrigue.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1c1110",
+  "theme_color": "#1c1110",
+  "categories": ["entertainment"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Intrigues", "url": "./#/intrigues", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

@@ -1,0 +1,1122 @@
+{
+ "schema": 1,
+ "updatedAt": "2026-12-30T15:29:36.000Z",
+ "importance": [
+  {
+   "id": "essentiel",
+   "label": "Incontournable",
+   "description": "Sans lui, on perd le fil."
+  },
+  {
+   "id": "important",
+   "label": "Important",
+   "description": "Fait nettement avancer l’univers."
+  },
+  {
+   "id": "complement",
+   "label": "Complémentaire",
+   "description": "Enrichit l’histoire."
+  },
+  {
+   "id": "facultatif",
+   "label": "Facultatif",
+   "description": "Pour le plaisir."
+  }
+ ],
+ "titles": [
+  {
+   "id": "iron-man",
+   "title": "Iron Man",
+   "type": "film",
+   "date": "2008-05-02",
+   "phase": 1,
+   "importance": "essentiel",
+   "note": ""
+  },
+  {
+   "id": "hulk",
+   "title": "L’Incroyable Hulk",
+   "type": "film",
+   "date": "2008-06-13",
+   "phase": 1,
+   "importance": "facultatif",
+   "note": ""
+  },
+  {
+   "id": "iron-man-2",
+   "title": "Iron Man 2",
+   "type": "film",
+   "date": "2010-05-07",
+   "phase": 1,
+   "importance": "facultatif",
+   "note": ""
+  },
+  {
+   "id": "thor",
+   "title": "Thor",
+   "type": "film",
+   "date": "2011-05-06",
+   "phase": 1,
+   "importance": "complement",
+   "note": ""
+  },
+  {
+   "id": "captain-america",
+   "title": "Captain America : First Avenger",
+   "type": "film",
+   "date": "2011-07-22",
+   "phase": 1,
+   "importance": "important",
+   "note": ""
+  },
+  {
+   "id": "avengers",
+   "title": "Avengers",
+   "type": "film",
+   "date": "2012-05-04",
+   "phase": 1,
+   "importance": "essentiel",
+   "note": ""
+  },
+  {
+   "id": "iron-man-3",
+   "title": "Iron Man 3",
+   "type": "film",
+   "date": "2013-05-03",
+   "phase": 2,
+   "importance": "facultatif",
+   "note": ""
+  },
+  {
+   "id": "thor-2",
+   "title": "Thor : Le Monde des ténèbres",
+   "type": "film",
+   "date": "2013-11-08",
+   "phase": 2,
+   "importance": "facultatif",
+   "note": ""
+  },
+  {
+   "id": "winter-soldier",
+   "title": "Captain America : Le Soldat de l’hiver",
+   "type": "film",
+   "date": "2014-04-04",
+   "phase": 2,
+   "importance": "essentiel",
+   "note": ""
+  },
+  {
+   "id": "gotg",
+   "title": "Les Gardiens de la Galaxie",
+   "type": "film",
+   "date": "2014-08-01",
+   "phase": 2,
+   "importance": "important",
+   "note": ""
+  },
+  {
+   "id": "aou",
+   "title": "Avengers : L’Ère d’Ultron",
+   "type": "film",
+   "date": "2015-05-01",
+   "phase": 2,
+   "importance": "important",
+   "note": ""
+  },
+  {
+   "id": "ant-man",
+   "title": "Ant-Man",
+   "type": "film",
+   "date": "2015-07-17",
+   "phase": 2,
+   "importance": "complement",
+   "note": ""
+  },
+  {
+   "id": "civil-war",
+   "title": "Captain America : Civil War",
+   "type": "film",
+   "date": "2016-05-06",
+   "phase": 3,
+   "importance": "essentiel",
+   "note": ""
+  },
+  {
+   "id": "doctor-strange",
+   "title": "Doctor Strange",
+   "type": "film",
+   "date": "2016-11-04",
+   "phase": 3,
+   "importance": "important",
+   "note": ""
+  },
+  {
+   "id": "gotg2",
+   "title": "Les Gardiens de la Galaxie Vol. 2",
+   "type": "film",
+   "date": "2017-05-05",
+   "phase": 3,
+   "importance": "complement",
+   "note": ""
+  },
+  {
+   "id": "homecoming",
+   "title": "Spider-Man : Homecoming",
+   "type": "film",
+   "date": "2017-07-07",
+   "phase": 3,
+   "importance": "complement",
+   "note": ""
+  },
+  {
+   "id": "ragnarok",
+   "title": "Thor : Ragnarok",
+   "type": "film",
+   "date": "2017-11-03",
+   "phase": 3,
+   "importance": "important",
+   "note": ""
+  },
+  {
+   "id": "black-panther",
+   "title": "Black Panther",
+   "type": "film",
+   "date": "2018-02-16",
+   "phase": 3,
+   "importance": "important",
+   "note": ""
+  },
+  {
+   "id": "infinity-war",
+   "title": "Avengers : Infinity War",
+   "type": "film",
+   "date": "2018-04-27",
+   "phase": 3,
+   "importance": "essentiel",
+   "note": ""
+  },
+  {
+   "id": "ant-man-wasp",
+   "title": "Ant-Man et la Guêpe",
+   "type": "film",
+   "date": "2018-07-06",
+   "phase": 3,
+   "importance": "facultatif",
+   "note": ""
+  },
+  {
+   "id": "captain-marvel",
+   "title": "Captain Marvel",
+   "type": "film",
+   "date": "2019-03-08",
+   "phase": 3,
+   "importance": "complement",
+   "note": ""
+  },
+  {
+   "id": "endgame",
+   "title": "Avengers : Endgame",
+   "type": "film",
+   "date": "2019-04-26",
+   "phase": 3,
+   "importance": "essentiel",
+   "note": ""
+  },
+  {
+   "id": "ffh",
+   "title": "Spider-Man : Far From Home",
+   "type": "film",
+   "date": "2019-07-02",
+   "phase": 3,
+   "importance": "complement",
+   "note": ""
+  },
+  {
+   "id": "wandavision",
+   "title": "WandaVision",
+   "type": "serie",
+   "date": "2021-01-15",
+   "phase": 4,
+   "importance": "important",
+   "note": ""
+  },
+  {
+   "id": "falcon",
+   "title": "Falcon et le Soldat de l’Hiver",
+   "type": "serie",
+   "date": "2021-03-19",
+   "phase": 4,
+   "importance": "important",
+   "note": ""
+  },
+  {
+   "id": "loki",
+   "title": "Loki — saison 1",
+   "type": "serie",
+   "date": "2021-06-09",
+   "phase": 4,
+   "importance": "essentiel",
+   "note": ""
+  },
+  {
+   "id": "black-widow",
+   "title": "Black Widow",
+   "type": "film",
+   "date": "2021-07-09",
+   "phase": 4,
+   "importance": "complement",
+   "note": ""
+  },
+  {
+   "id": "what-if",
+   "title": "What If…? — saison 1",
+   "type": "animation",
+   "date": "2021-08-11",
+   "phase": 4,
+   "importance": "facultatif",
+   "note": ""
+  },
+  {
+   "id": "shang-chi",
+   "title": "Shang-Chi et la Légende des Dix Anneaux",
+   "type": "film",
+   "date": "2021-09-03",
+   "phase": 4,
+   "importance": "complement",
+   "note": ""
+  },
+  {
+   "id": "eternals",
+   "title": "Les Éternels",
+   "type": "film",
+   "date": "2021-11-05",
+   "phase": 4,
+   "importance": "facultatif",
+   "note": ""
+  },
+  {
+   "id": "hawkeye",
+   "title": "Hawkeye",
+   "type": "serie",
+   "date": "2021-11-24",
+   "phase": 4,
+   "importance": "complement",
+   "note": ""
+  },
+  {
+   "id": "nwh",
+   "title": "Spider-Man : No Way Home",
+   "type": "film",
+   "date": "2021-12-17",
+   "phase": 4,
+   "importance": "essentiel",
+   "note": ""
+  },
+  {
+   "id": "moon-knight",
+   "title": "Moon Knight",
+   "type": "serie",
+   "date": "2022-03-30",
+   "phase": 4,
+   "importance": "facultatif",
+   "note": ""
+  },
+  {
+   "id": "dsmom",
+   "title": "Doctor Strange in the Multiverse of Madness",
+   "type": "film",
+   "date": "2022-05-06",
+   "phase": 4,
+   "importance": "essentiel",
+   "note": ""
+  },
+  {
+   "id": "ms-marvel",
+   "title": "Miss Marvel",
+   "type": "serie",
+   "date": "2022-06-08",
+   "phase": 4,
+   "importance": "complement",
+   "note": ""
+  },
+  {
+   "id": "love-thunder",
+   "title": "Thor : Love and Thunder",
+   "type": "film",
+   "date": "2022-07-08",
+   "phase": 4,
+   "importance": "facultatif",
+   "note": ""
+  },
+  {
+   "id": "i-am-groot",
+   "title": "Je s’appelle Groot",
+   "type": "animation",
+   "date": "2022-08-10",
+   "phase": 4,
+   "importance": "facultatif",
+   "note": ""
+  },
+  {
+   "id": "she-hulk",
+   "title": "She-Hulk : Avocate",
+   "type": "serie",
+   "date": "2022-08-18",
+   "phase": 4,
+   "importance": "facultatif",
+   "note": ""
+  },
+  {
+   "id": "werewolf",
+   "title": "Werewolf by Night",
+   "type": "special",
+   "date": "2022-10-07",
+   "phase": 4,
+   "importance": "facultatif",
+   "note": ""
+  },
+  {
+   "id": "wakanda-forever",
+   "title": "Black Panther : Wakanda Forever",
+   "type": "film",
+   "date": "2022-11-11",
+   "phase": 4,
+   "importance": "complement",
+   "note": ""
+  },
+  {
+   "id": "holiday",
+   "title": "Les Gardiens de la Galaxie : Joyeuses Fêtes",
+   "type": "special",
+   "date": "2022-11-25",
+   "phase": 4,
+   "importance": "facultatif",
+   "note": ""
+  },
+  {
+   "id": "quantumania",
+   "title": "Ant-Man et la Guêpe : Quantumania",
+   "type": "film",
+   "date": "2023-02-17",
+   "phase": 5,
+   "importance": "complement",
+   "note": ""
+  },
+  {
+   "id": "gotg3",
+   "title": "Les Gardiens de la Galaxie Vol. 3",
+   "type": "film",
+   "date": "2023-05-05",
+   "phase": 5,
+   "importance": "complement",
+   "note": ""
+  },
+  {
+   "id": "secret-invasion",
+   "title": "Secret Invasion",
+   "type": "serie",
+   "date": "2023-06-21",
+   "phase": 5,
+   "importance": "facultatif",
+   "note": ""
+  },
+  {
+   "id": "loki-2",
+   "title": "Loki — saison 2",
+   "type": "serie",
+   "date": "2023-10-05",
+   "phase": 5,
+   "importance": "essentiel",
+   "note": ""
+  },
+  {
+   "id": "marvels",
+   "title": "The Marvels",
+   "type": "film",
+   "date": "2023-11-10",
+   "phase": 5,
+   "importance": "complement",
+   "note": ""
+  },
+  {
+   "id": "what-if-2",
+   "title": "What If…? — saison 2",
+   "type": "animation",
+   "date": "2023-12-22",
+   "phase": 5,
+   "importance": "facultatif",
+   "note": ""
+  },
+  {
+   "id": "echo",
+   "title": "Echo",
+   "type": "serie",
+   "date": "2024-01-09",
+   "phase": 5,
+   "importance": "facultatif",
+   "note": ""
+  },
+  {
+   "id": "deadpool-wolverine",
+   "title": "Deadpool & Wolverine",
+   "type": "film",
+   "date": "2024-07-26",
+   "phase": 5,
+   "importance": "important",
+   "note": ""
+  },
+  {
+   "id": "agatha",
+   "title": "Agatha All Along",
+   "type": "serie",
+   "date": "2024-09-18",
+   "phase": 5,
+   "importance": "complement",
+   "note": ""
+  },
+  {
+   "id": "what-if-3",
+   "title": "What If…? — saison 3",
+   "type": "animation",
+   "date": "2024-12-22",
+   "phase": 5,
+   "importance": "facultatif",
+   "note": ""
+  },
+  {
+   "id": "brave-new-world",
+   "title": "Captain America : Brave New World",
+   "type": "film",
+   "date": "2025-02-14",
+   "phase": 5,
+   "importance": "important",
+   "note": ""
+  },
+  {
+   "id": "daredevil-ba",
+   "title": "Daredevil : Born Again — saison 1",
+   "type": "serie",
+   "date": "2025-03-04",
+   "phase": 5,
+   "importance": "complement",
+   "note": ""
+  },
+  {
+   "id": "thunderbolts",
+   "title": "Thunderbolts*",
+   "type": "film",
+   "date": "2025-05-02",
+   "phase": 5,
+   "importance": "essentiel",
+   "note": ""
+  },
+  {
+   "id": "ironheart",
+   "title": "Ironheart",
+   "type": "serie",
+   "date": "2025-06-24",
+   "phase": 5,
+   "importance": "facultatif",
+   "note": ""
+  },
+  {
+   "id": "ff",
+   "title": "Les 4 Fantastiques : Premiers pas",
+   "type": "film",
+   "date": "2025-07-25",
+   "phase": 6,
+   "importance": "essentiel",
+   "note": ""
+  },
+  {
+   "id": "eyes-of-wakanda",
+   "title": "Eyes of Wakanda",
+   "type": "animation",
+   "date": "2025-08-01",
+   "phase": 6,
+   "importance": "facultatif",
+   "note": ""
+  },
+  {
+   "id": "zombies",
+   "title": "Marvel Zombies",
+   "type": "animation",
+   "date": "2025-09-24",
+   "phase": 6,
+   "importance": "facultatif",
+   "note": ""
+  },
+  {
+   "id": "wonder-man",
+   "title": "Wonder Man",
+   "type": "serie",
+   "date": "2026-01-27",
+   "phase": 6,
+   "importance": "facultatif",
+   "note": ""
+  },
+  {
+   "id": "daredevil-ba-2",
+   "title": "Daredevil : Born Again — saison 2",
+   "type": "serie",
+   "date": "2026-03-24",
+   "phase": 6,
+   "importance": "complement",
+   "note": ""
+  },
+  {
+   "id": "punisher",
+   "title": "The Punisher : One Last Kill",
+   "type": "special",
+   "date": "2026-05-12",
+   "phase": 6,
+   "importance": "facultatif",
+   "note": ""
+  },
+  {
+   "id": "bnd",
+   "title": "Spider-Man : Brand New Day",
+   "type": "film",
+   "date": "2026-07-31",
+   "phase": 6,
+   "importance": "important",
+   "note": ""
+  },
+  {
+   "id": "visionquest",
+   "title": "VisionQuest",
+   "type": "serie",
+   "date": "2026-10-14",
+   "phase": 6,
+   "importance": "complement",
+   "note": ""
+  },
+  {
+   "id": "doomsday",
+   "title": "Avengers : Doomsday",
+   "type": "film",
+   "date": "2026-12-18",
+   "phase": 6,
+   "importance": "essentiel",
+   "note": ""
+  },
+  {
+   "id": "secret-wars",
+   "title": "Avengers : Secret Wars",
+   "type": "film",
+   "date": "2027-12-17",
+   "phase": 6,
+   "importance": "essentiel",
+   "note": ""
+  },
+  {
+   "id": "daredevil-born-again-saison-3",
+   "title": "Daredevil : Born Again -- saison 3",
+   "type": "serie",
+   "date": "2027-03-04",
+   "phase": 6,
+   "importance": "facultatif",
+   "note": ""
+  },
+  {
+   "id": "x-men",
+   "title": "X-Men",
+   "type": "film",
+   "date": "2028-05-03",
+   "phase": 7,
+   "importance": "essentiel",
+   "note": ""
+  },
+  {
+   "id": "ghostrider",
+   "title": "Ghostrider",
+   "type": "film",
+   "date": "2028-07-26",
+   "phase": 7,
+   "importance": "essentiel",
+   "note": ""
+  },
+  {
+   "id": "black-panther-3",
+   "title": "Black Panther 3",
+   "type": "film",
+   "date": "2028-12-13",
+   "phase": 7,
+   "importance": "essentiel",
+   "note": ""
+  },
+  {
+   "id": "shang-chi-2",
+   "title": "Shang-Chi 2",
+   "type": "film",
+   "date": "",
+   "phase": 7,
+   "importance": "essentiel",
+   "note": ""
+  },
+  {
+   "id": "nova",
+   "title": "Nova",
+   "type": "film",
+   "date": "",
+   "phase": 7,
+   "importance": "essentiel",
+   "note": ""
+  },
+  {
+   "id": "midnight-sons",
+   "title": "Midnight Sons",
+   "type": "film",
+   "date": "",
+   "phase": 7,
+   "importance": "essentiel",
+   "note": ""
+  }
+ ],
+ "intrigues": [
+  {
+   "id": "pierres",
+   "name": "Les Pierres d’Infinité",
+   "hue": 305,
+   "description": "La quête des six Pierres, des premiers indices jusqu’à leur dénouement.",
+   "elements": [
+    {
+     "titleId": "captain-america",
+     "importance": "important",
+     "what": "Le Tesseract (Pierre de l’Espace) entre en jeu."
+    },
+    {
+     "titleId": "avengers",
+     "importance": "important",
+     "what": "Le Tesseract et le sceptre de Loki réunissent l’équipe ; Thanos apparaît."
+    },
+    {
+     "titleId": "thor-2",
+     "importance": "complement",
+     "what": "L’Éther se révèle être la Pierre de la Réalité."
+    },
+    {
+     "titleId": "gotg",
+     "importance": "essentiel",
+     "what": "La Pierre du Pouvoir, et la menace de Thanos se précise."
+    },
+    {
+     "titleId": "aou",
+     "importance": "important",
+     "what": "La Pierre de l’Esprit donne vie à Vision."
+    },
+    {
+     "titleId": "doctor-strange",
+     "importance": "important",
+     "what": "L’Œil d’Agamotto contient la Pierre du Temps."
+    },
+    {
+     "titleId": "infinity-war",
+     "importance": "essentiel",
+     "what": "Thanos réunit les six Pierres."
+    },
+    {
+     "titleId": "endgame",
+     "importance": "essentiel",
+     "what": "Le braquage temporel et le dénouement."
+    }
+   ]
+  },
+  {
+   "id": "multivers",
+   "name": "Multivers et incursions",
+   "hue": 250,
+   "description": "L’ouverture des réalités parallèles, qui mène à Doomsday puis Secret Wars.",
+   "elements": [
+    {
+     "titleId": "endgame",
+     "importance": "complement",
+     "what": "Un Loki s’échappe avec le Tesseract et crée une branche."
+    },
+    {
+     "titleId": "loki",
+     "importance": "essentiel",
+     "what": "La TVA, Celui qui demeure et l’éclatement de la ligne temporelle."
+    },
+    {
+     "titleId": "what-if",
+     "importance": "complement",
+     "what": "Exploration de réalités alternatives."
+    },
+    {
+     "titleId": "nwh",
+     "importance": "essentiel",
+     "what": "Un sort fait venir des personnages d’autres univers."
+    },
+    {
+     "titleId": "dsmom",
+     "importance": "essentiel",
+     "what": "La notion d’incursion est posée."
+    },
+    {
+     "titleId": "quantumania",
+     "importance": "important",
+     "what": "Kang et ses variants."
+    },
+    {
+     "titleId": "loki-2",
+     "importance": "essentiel",
+     "what": "Loki prend en charge les branches du multivers."
+    },
+    {
+     "titleId": "marvels",
+     "importance": "important",
+     "what": "Une porte s’ouvre vers l’univers des mutants."
+    },
+    {
+     "titleId": "deadpool-wolverine",
+     "importance": "important",
+     "what": "La TVA et le sort des univers condamnés."
+    },
+    {
+     "titleId": "ff",
+     "importance": "essentiel",
+     "what": "Un autre univers, et l’arrivée de Fatalis se prépare."
+    },
+    {
+     "titleId": "doomsday",
+     "importance": "essentiel",
+     "what": "Fatalis passe au premier plan."
+    },
+    {
+     "titleId": "secret-wars",
+     "importance": "essentiel",
+     "what": "Conclusion annoncée de la saga du Multivers."
+    }
+   ]
+  },
+  {
+   "id": "avengers",
+   "name": "L’équipe des Avengers",
+   "hue": 25,
+   "description": "Formation, rupture et reconstruction de l’équipe.",
+   "elements": [
+    {
+     "titleId": "iron-man",
+     "importance": "complement",
+     "what": "Nick Fury évoque l’Initiative Avengers."
+    },
+    {
+     "titleId": "avengers",
+     "importance": "essentiel",
+     "what": "La première réunion de l’équipe."
+    },
+    {
+     "titleId": "winter-soldier",
+     "importance": "important",
+     "what": "La chute du SHIELD."
+    },
+    {
+     "titleId": "aou",
+     "importance": "important",
+     "what": "Une nouvelle formation prend le relais."
+    },
+    {
+     "titleId": "civil-war",
+     "importance": "essentiel",
+     "what": "L’équipe se déchire."
+    },
+    {
+     "titleId": "infinity-war",
+     "importance": "important",
+     "what": "La défaite."
+    },
+    {
+     "titleId": "endgame",
+     "importance": "essentiel",
+     "what": "La fin d’une époque et la passation du bouclier."
+    },
+    {
+     "titleId": "falcon",
+     "importance": "important",
+     "what": "Sam Wilson assume le rôle de Captain America."
+    },
+    {
+     "titleId": "brave-new-world",
+     "importance": "important",
+     "what": "La question de reformer les Avengers."
+    },
+    {
+     "titleId": "thunderbolts",
+     "importance": "essentiel",
+     "what": "Une nouvelle équipe est présentée au public."
+    },
+    {
+     "titleId": "doomsday",
+     "importance": "essentiel",
+     "what": "Le prochain grand rassemblement."
+    }
+   ]
+  },
+  {
+   "id": "thunderbolts",
+   "name": "Valentina et les Thunderbolts",
+   "hue": 80,
+   "description": "Comment les marginaux se retrouvent dans la même équipe.",
+   "elements": [
+    {
+     "titleId": "falcon",
+     "importance": "important",
+     "what": "Valentina recrute John Walker."
+    },
+    {
+     "titleId": "black-widow",
+     "importance": "important",
+     "what": "Entrée en scène de Yelena."
+    },
+    {
+     "titleId": "hawkeye",
+     "importance": "complement",
+     "what": "Yelena poursuit sa route."
+    },
+    {
+     "titleId": "wakanda-forever",
+     "importance": "complement",
+     "what": "Valentina étend son influence."
+    },
+    {
+     "titleId": "thunderbolts",
+     "importance": "essentiel",
+     "what": "L’équipe se forme."
+    }
+   ]
+  },
+  {
+   "id": "releve",
+   "name": "La relève",
+   "hue": 150,
+   "description": "La nouvelle génération de héros.",
+   "elements": [
+    {
+     "titleId": "hawkeye",
+     "importance": "important",
+     "what": "Kate Bishop."
+    },
+    {
+     "titleId": "dsmom",
+     "importance": "complement",
+     "what": "America Chavez."
+    },
+    {
+     "titleId": "ms-marvel",
+     "importance": "important",
+     "what": "Kamala Khan."
+    },
+    {
+     "titleId": "wakanda-forever",
+     "importance": "important",
+     "what": "Riri Williams et une nouvelle Black Panther."
+    },
+    {
+     "titleId": "quantumania",
+     "importance": "complement",
+     "what": "Cassie Lang enfile son costume."
+    },
+    {
+     "titleId": "marvels",
+     "importance": "essentiel",
+     "what": "Kamala commence à recruter."
+    },
+    {
+     "titleId": "ironheart",
+     "importance": "important",
+     "what": "Riri Williams en solo."
+    }
+   ]
+  },
+  {
+   "id": "wanda-vision",
+   "name": "Wanda et Vision",
+   "hue": 350,
+   "description": "Leur histoire, la sorcellerie et ce qu’il en reste.",
+   "elements": [
+    {
+     "titleId": "aou",
+     "importance": "important",
+     "what": "Wanda rejoint les Avengers et Vision naît."
+    },
+    {
+     "titleId": "civil-war",
+     "importance": "complement",
+     "what": "Ils se rapprochent."
+    },
+    {
+     "titleId": "infinity-war",
+     "importance": "important",
+     "what": "Le sacrifice."
+    },
+    {
+     "titleId": "wandavision",
+     "importance": "essentiel",
+     "what": "Westview, la Sorcière Rouge et le Vision blanc."
+    },
+    {
+     "titleId": "dsmom",
+     "importance": "essentiel",
+     "what": "Le Darkhold et la chute de Wanda."
+    },
+    {
+     "titleId": "agatha",
+     "importance": "important",
+     "what": "La suite pour Agatha et Billy."
+    },
+    {
+     "titleId": "visionquest",
+     "importance": "essentiel",
+     "what": "Le Vision blanc à la recherche de lui-même."
+    }
+   ]
+  },
+  {
+   "id": "new-york",
+   "name": "Les rues de New York",
+   "hue": 45,
+   "description": "Fisk, Daredevil et les héros de quartier.",
+   "elements": [
+    {
+     "titleId": "hawkeye",
+     "importance": "important",
+     "what": "Le Caïd refait surface."
+    },
+    {
+     "titleId": "nwh",
+     "importance": "complement",
+     "what": "Matt Murdock apparaît."
+    },
+    {
+     "titleId": "she-hulk",
+     "importance": "complement",
+     "what": "Daredevil fait un passage remarqué."
+    },
+    {
+     "titleId": "echo",
+     "importance": "important",
+     "what": "Maya Lopez face au Caïd."
+    },
+    {
+     "titleId": "daredevil-ba",
+     "importance": "essentiel",
+     "what": "Fisk prend la mairie."
+    },
+    {
+     "titleId": "daredevil-ba-2",
+     "importance": "essentiel",
+     "what": "L’affrontement continue."
+    },
+    {
+     "titleId": "punisher",
+     "importance": "complement",
+     "what": "Retour de Frank Castle."
+    },
+    {
+     "titleId": "bnd",
+     "importance": "important",
+     "what": "Peter Parker repart de zéro à New York."
+    },
+    {
+     "titleId": "daredevil-born-again-saison-3",
+     "importance": "essentiel",
+     "what": ""
+    }
+   ]
+  },
+  {
+   "id": "quoi-voir-pour-comprendre-doomsday",
+   "name": "Quoi voir pour comprendre Doomsday",
+   "description": "",
+   "hue": 150,
+   "elements": [
+    {
+     "titleId": "wandavision",
+     "importance": "important",
+     "what": ""
+    },
+    {
+     "titleId": "loki",
+     "importance": "essentiel",
+     "what": ""
+    },
+    {
+     "titleId": "black-widow",
+     "importance": "complement",
+     "what": ""
+    },
+    {
+     "titleId": "shang-chi",
+     "importance": "complement",
+     "what": ""
+    },
+    {
+     "titleId": "nwh",
+     "importance": "important",
+     "what": ""
+    },
+    {
+     "titleId": "dsmom",
+     "importance": "essentiel",
+     "what": ""
+    },
+    {
+     "titleId": "wakanda-forever",
+     "importance": "complement",
+     "what": ""
+    },
+    {
+     "titleId": "loki-2",
+     "importance": "essentiel",
+     "what": ""
+    },
+    {
+     "titleId": "deadpool-wolverine",
+     "importance": "complement",
+     "what": ""
+    },
+    {
+     "titleId": "agatha",
+     "importance": "facultatif",
+     "what": ""
+    },
+    {
+     "titleId": "brave-new-world",
+     "importance": "complement",
+     "what": ""
+    },
+    {
+     "titleId": "thunderbolts",
+     "importance": "essentiel",
+     "what": ""
+    },
+    {
+     "titleId": "ff",
+     "importance": "essentiel",
+     "what": ""
+    },
+    {
+     "titleId": "bnd",
+     "importance": "complement",
+     "what": ""
+    },
+    {
+     "titleId": "visionquest",
+     "importance": "complement",
+     "what": ""
+    },
+    {
+     "titleId": "doomsday",
+     "importance": "essentiel",
+     "what": ""
+    },
+    {
+     "titleId": "secret-wars",
+     "importance": "essentiel",
+     "what": ""
+    }
+   ]
+  }
+ ]
+}
